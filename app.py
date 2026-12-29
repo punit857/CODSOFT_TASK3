@@ -1,7 +1,7 @@
 import streamlit as st
 import torch
 from PIL import Image
-from transformers import BlipProcessor, BlipForConditionalGeneration
+from transformers.models.blip import BlipProcessor, BlipForConditionalGeneration
 
 st.set_page_config(page_title="Image Captioning", page_icon="🖼️", layout="centered")
 
